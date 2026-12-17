@@ -1,0 +1,443 @@
+{
+  "theme": "light",
+  "businessName": "الدروبي للصرافة والتحويلات",
+  "ownerName": "Eyad Aldroubi",
+  "updatedAt": 1797518611545,
+  "warehouses": [
+    "الدروبي الصوامل"
+  ],
+  "vendors": [
+    "الحميدي"
+  ],
+  "customers": [
+    "الخالد للاكترونيات"
+  ],
+  "products": [
+    {
+      "id": "p_1797463590626",
+      "name": "شرايح سواء",
+      "code": "4188422447",
+      "altSku": "",
+      "buyPrice": 110,
+      "category": "شرايح",
+      "priceLabel": "سعر الأساس",
+      "sellPrice": 120,
+      "secondaryUnit": false,
+      "attribute": "",
+      "note": "",
+      "imageUrl": ""
+    },
+    {
+      "id": "p_1797463552053",
+      "name": "شرايح موبايلي",
+      "code": "3532236335",
+      "altSku": "",
+      "buyPrice": 90,
+      "category": "شرايح",
+      "priceLabel": "سعر الأساس",
+      "sellPrice": 110,
+      "secondaryUnit": false,
+      "attribute": "",
+      "note": "",
+      "imageUrl": ""
+    }
+  ],
+  "serials": [
+    {
+      "sn": "8996603421268743408",
+      "productId": "p_1797463552053",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 90,
+      "sellPrice": 110
+    },
+    {
+      "sn": "89966034212668743409",
+      "productId": "p_1797463552053",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 90,
+      "sellPrice": 110
+    },
+    {
+      "sn": "8996603430261990253",
+      "productId": "p_1797463552053",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 90,
+      "sellPrice": 110
+    },
+    {
+      "sn": "8996603430261986388",
+      "productId": "p_1797463552053",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 90,
+      "sellPrice": 110
+    },
+    {
+      "sn": "8996603431268743461",
+      "productId": "p_1797463552053",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 90,
+      "sellPrice": 110
+    },
+    {
+      "sn": "8996603430261986380",
+      "productId": "p_1797463552053",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 90,
+      "sellPrice": 110
+    },
+    {
+      "sn": "8996603430261986125",
+      "productId": "p_1797463552053",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 90,
+      "sellPrice": 110
+    },
+    {
+      "sn": "8996603431268743405",
+      "productId": "p_1797463552053",
+      "status": "sold",
+      "vendor": "الحميدي",
+      "customer": "الخالد للاكترونيات",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 90,
+      "sellPrice": 100,
+      "soldAt": "12/17/2026, 5:29:53 PM"
+    },
+    {
+      "sn": "8996603430261986372",
+      "productId": "p_1797463552053",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 90,
+      "sellPrice": 110
+    },
+    {
+      "sn": "8996603430261986366",
+      "productId": "p_1797463552053",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 90,
+      "sellPrice": 110
+    },
+    {
+      "sn": "8996603430261986374",
+      "productId": "p_1797463552053",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 90,
+      "sellPrice": 110
+    },
+    {
+      "sn": "8996603430261986368",
+      "productId": "p_1797463552053",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 90,
+      "sellPrice": 110
+    },
+    {
+      "sn": "8996603430261986135",
+      "productId": "p_1797463552053",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 90,
+      "sellPrice": 110
+    },
+    {
+      "sn": "8996603430261986387",
+      "productId": "p_1797463552053",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 90,
+      "sellPrice": 110
+    },
+    {
+      "sn": "8996603430268743472",
+      "productId": "p_1797463552053",
+      "status": "sold",
+      "vendor": "الحميدي",
+      "customer": "الخالد للاكترونيات",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 90,
+      "sellPrice": 100,
+      "soldAt": "12/17/2026, 5:29:53 PM"
+    },
+    {
+      "sn": "8996603421268743452",
+      "productId": "p_1797463552053",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 90,
+      "sellPrice": 110
+    },
+    {
+      "sn": "8996603430260021247",
+      "productId": "p_1797463552053",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 90,
+      "sellPrice": 110
+    },
+    {
+      "sn": "8996603430261990160",
+      "productId": "p_1797463552053",
+      "status": "sold",
+      "vendor": "الحميدي",
+      "customer": "الخالد للاكترونيات",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 90,
+      "sellPrice": 100,
+      "soldAt": "12/17/2026, 5:29:53 PM"
+    },
+    {
+      "sn": "8996603430268818828",
+      "productId": "p_1797463552053",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 90,
+      "sellPrice": 110
+    },
+    {
+      "sn": "8996603430261988687",
+      "productId": "p_1797463552053",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 90,
+      "sellPrice": 110
+    },
+    {
+      "sn": "899660148006101596",
+      "productId": "p_1797463590626",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 110,
+      "sellPrice": 120
+    },
+    {
+      "sn": "899660148006113439",
+      "productId": "p_1797463590626",
+      "status": "sold",
+      "vendor": "الحميدي",
+      "customer": "الخالد للاكترونيات",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 110,
+      "sellPrice": 120,
+      "soldAt": "12/17/2026, 5:31:02 PM"
+    },
+    {
+      "sn": "899660148006104098",
+      "productId": "p_1797463590626",
+      "status": "sold",
+      "vendor": "الحميدي",
+      "customer": "الخالد للاكترونيات",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 110,
+      "sellPrice": 120,
+      "soldAt": "12/17/2026, 5:31:02 PM"
+    },
+    {
+      "sn": "899660148006101833",
+      "productId": "p_1797463590626",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 110,
+      "sellPrice": 120
+    },
+    {
+      "sn": "899660148006101842",
+      "productId": "p_1797463590626",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 110,
+      "sellPrice": 120
+    },
+    {
+      "sn": "899660148006104207",
+      "productId": "p_1797463590626",
+      "status": "available",
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "buyPrice": 110,
+      "sellPrice": 120
+    }
+  ],
+  "transactions": [
+    {
+      "id": "tx_1797517862501",
+      "type": "out",
+      "productId": "p_1797463590626",
+      "productName": "شرايح سواء",
+      "productCode": "4188422447",
+      "qty": 2,
+      "beforeQty": 6,
+      "afterQty": 4,
+      "unitPrice": 120,
+      "subtotal": 240,
+      "discount": 0,
+      "taxPct": 0,
+      "total": 240,
+      "paid": true,
+      "edited": false,
+      "vendor": "",
+      "customer": "الخالد للاكترونيات",
+      "warehouse": "الدروبي الصوامل",
+      "date": "12/17/2026, 5:31:02 PM",
+      "user": "Eyad Aldroubi",
+      "serials": [
+        "899660148006113439",
+        "899660148006104098"
+      ]
+    },
+    {
+      "id": "tx_1797517793331",
+      "type": "out",
+      "productId": "p_1797463552053",
+      "productName": "شرايح موبايلي",
+      "productCode": "3532236335",
+      "qty": 3,
+      "beforeQty": 20,
+      "afterQty": 17,
+      "unitPrice": 100,
+      "subtotal": 300,
+      "discount": 0,
+      "taxPct": 0,
+      "total": 300,
+      "paid": true,
+      "edited": false,
+      "vendor": "",
+      "customer": "الخالد للاكترونيات",
+      "warehouse": "الدروبي الصوامل",
+      "date": "12/17/2026, 5:29:53 PM",
+      "user": "Eyad Aldroubi",
+      "serials": [
+        "8996603430268743472",
+        "8996603431268743405",
+        "8996603430261990160"
+      ]
+    },
+    {
+      "id": "tx_1797463805121",
+      "type": "in",
+      "productId": "p_1797463552053",
+      "productName": "شرايح موبايلي",
+      "productCode": "3532236335",
+      "qty": 20,
+      "beforeQty": 0,
+      "afterQty": 20,
+      "unitPrice": 90,
+      "subtotal": 1800,
+      "discount": 0,
+      "taxPct": 0,
+      "total": 1800,
+      "paid": false,
+      "edited": false,
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "notes": "",
+      "date": "12/17/2026, 2:30:05 AM",
+      "user": "Eyad Aldroubi",
+      "serials": [
+        "8996603430261988687",
+        "8996603430268818828",
+        "8996603430261990160",
+        "8996603430260021247",
+        "8996603421268743452",
+        "8996603430268743472",
+        "8996603430261986387",
+        "8996603430261986135",
+        "8996603430261986368",
+        "8996603430261986374",
+        "8996603430261986366",
+        "8996603430261986372",
+        "8996603431268743405",
+        "8996603430261986125",
+        "8996603430261986380",
+        "8996603431268743461",
+        "8996603430261986388",
+        "8996603430261990253",
+        "89966034212668743409",
+        "8996603421268743408"
+      ]
+    },
+    {
+      "id": "tx_1797463698088",
+      "type": "in",
+      "productId": "p_1797463590626",
+      "productName": "شرايح سواء",
+      "productCode": "4188422447",
+      "qty": 6,
+      "beforeQty": 0,
+      "afterQty": 6,
+      "unitPrice": 110,
+      "subtotal": 660,
+      "discount": 0,
+      "taxPct": 0,
+      "total": 660,
+      "paid": false,
+      "edited": false,
+      "vendor": "الحميدي",
+      "customer": "",
+      "warehouse": "الدروبي الصوامل",
+      "notes": "",
+      "date": "12/17/2026, 2:28:18 AM",
+      "user": "Eyad Aldroubi",
+      "serials": [
+        "899660148006104207",
+        "899660148006101842",
+        "899660148006101833",
+        "899660148006104098",
+        "899660148006113439",
+        "899660148006101596"
+      ]
+    }
+  ]
+}
